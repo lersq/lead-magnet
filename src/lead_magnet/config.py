@@ -9,7 +9,6 @@ class Config(BaseSettings):
     channel_url: str
 
     award_path: str
-    award_name: str
 
     model_config = SettingsConfigDict(
         env_file=".env",

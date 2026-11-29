@@ -11,7 +11,7 @@ router.callback_query.middleware(SubscriptionMiddleware())
 
 
 async def send_award(message: Message) -> None:
-    award_file = FSInputFile(path=config.award_path, filename=config.award_name)
+    award_file = FSInputFile(path=config.award_path)
 
     await message.answer_document(
         caption="Спасибо за подписку!\n\nВот ваш бонусный материал.",
