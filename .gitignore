@@ -8,3 +8,12 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Environment variables
+.env
+
+# Visual Studio Code
+.vscode
+
+# Ruff
+.ruff_cache

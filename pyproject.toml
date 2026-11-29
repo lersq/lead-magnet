@@ -6,12 +6,20 @@ readme = "README.md"
 authors = [
     { name = "lersq", email = "mavlovbogd@gmail.com" }
 ]
-requires-python = ">=3.15"
-dependencies = []
+requires-python = ">=3.11"
+dependencies = [
+    "aiogram>=3.34.0",
+    "pydantic-settings>=2.16.3",
+]
 
 [project.scripts]
-lead-magnet = "lead_magnet:main"
+lead-magnet = "lead_magnet.main:main"
 
 [build-system]
 requires = ["uv_build>=0.13.5,<0.14.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.6",
+]
